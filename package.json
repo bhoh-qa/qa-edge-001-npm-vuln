@@ -1,0 +1,15 @@
+{
+  "name": "qa-edge-001-npm-vuln",
+  "version": "1.0.0",
+  "description": "IVAS QA fixture - npm with known-vulnerable dependencies",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "dependencies": {
+    "lodash": "4.17.15",
+    "express": "4.16.0",
+    "minimist": "1.2.0",
+    "axios": "0.21.0",
+    "handlebars": "4.0.11",
+    "js-yaml": "3.13.0"
+  }
+}
